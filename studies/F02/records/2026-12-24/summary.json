@@ -1,0 +1,338 @@
+{
+  "first_numeric_passes": 45,
+  "first_expected": 48,
+  "first_missing": 3,
+  "supplemental_numeric_passes": 3,
+  "matched_primary_hits": 0,
+  "first_joint_verdict": "INCONCLUSIVE_MANDATORY_CONTROL_RECEIPTS_MISSING",
+  "matched_hypothesis": "NEGATIVE",
+  "received_max_metrics": {
+    "true_residual": 9.672972247599052e-09,
+    "qoi_error": 1.0001666267743146e-12,
+    "energy": 9.598883172895845e-13,
+    "force": 1.3860659738190633e-09,
+    "moment": 7.403163354093786e-10
+  },
+  "max_geneo_residual": 5.432177212845449e-13,
+  "first_wall_s": 21.97415202000002,
+  "rows": [
+    {
+      "index": 0,
+      "case": [
+        8,
+        12,
+        3,
+        "band"
+      ],
+      "N": 1248,
+      "primary": true,
+      "first_missing": [],
+      "matched_gate": {
+        "r6": false,
+        "affine": true,
+        "random": true,
+        "geneo": true
+      },
+      "matched_joint": false,
+      "geneo_max_gate": true,
+      "iterations": {
+        "AS": 7,
+        "AS_R6": 14,
+        "AS_A9": 16,
+        "AS_N9": 17,
+        "AS_C9": 14,
+        "AS_G9": 14,
+        "SA_R6": 49,
+        "IF_GMG": 39
+      },
+      "ranks": {
+        "AS": 0,
+        "AS_R6": 18,
+        "AS_A9": 27,
+        "AS_N9": 27,
+        "AS_C9": 27,
+        "AS_G9": 27,
+        "SA_R6": 48,
+        "IF_GMG": 144
+      },
+      "candidate_traction_spread": 3.3439917501705994e-13,
+      "affine_traction_spread": 1.497751124437781,
+      "diagnostic_totals": {
+        "AS": 0.034160770000084995,
+        "AS_R6": 0.07831803000010495,
+        "AS_A9": 0.03793635500005621,
+        "AS_N9": 0.041865372000074785,
+        "AS_C9": 0.05702020099988658,
+        "AS_G9": 0.30186721799998395,
+        "SA_R6": 0.025311483999985285,
+        "IF_GMG": 0.019996145000050092
+      }
+    },
+    {
+      "index": 1,
+      "case": [
+        8,
+        12,
+        3,
+        "layers"
+      ],
+      "N": 1248,
+      "primary": true,
+      "first_missing": [
+        "IF_GMG"
+      ],
+      "matched_gate": {
+        "r6": false,
+        "affine": false,
+        "random": false,
+        "geneo": false
+      },
+      "matched_joint": false,
+      "geneo_max_gate": true,
+      "iterations": {
+        "AS": 7,
+        "AS_R6": 16,
+        "AS_A9": 16,
+        "AS_N9": 17,
+        "AS_C9": 16,
+        "AS_G9": 14,
+        "SA_R6": 48,
+        "IF_GMG": 26
+      },
+      "ranks": {
+        "AS": 0,
+        "AS_R6": 18,
+        "AS_A9": 27,
+        "AS_N9": 27,
+        "AS_C9": 27,
+        "AS_G9": 27,
+        "SA_R6": 48,
+        "IF_GMG": 252
+      },
+      "candidate_traction_spread": 4.4408920985004606e-13,
+      "affine_traction_spread": 1.996003996003996,
+      "diagnostic_totals": {
+        "AS": 0.03036100600024838,
+        "AS_R6": 0.047082029999842234,
+        "AS_A9": 0.039289961999884326,
+        "AS_N9": 0.045380358000102206,
+        "AS_C9": 0.043146085000103085,
+        "AS_G9": 0.2972388639999508,
+        "SA_R6": 0.025858703000039895,
+        "IF_GMG": 0.03481950000002598
+      }
+    },
+    {
+      "index": 2,
+      "case": [
+        12,
+        16,
+        3,
+        "band"
+      ],
+      "N": 2448,
+      "primary": true,
+      "first_missing": [
+        "IF_GMG"
+      ],
+      "matched_gate": {
+        "r6": false,
+        "affine": false,
+        "random": false,
+        "geneo": false
+      },
+      "matched_joint": false,
+      "geneo_max_gate": true,
+      "iterations": {
+        "AS": 10,
+        "AS_R6": 17,
+        "AS_A9": 19,
+        "AS_N9": 21,
+        "AS_C9": 19,
+        "AS_G9": 17,
+        "SA_R6": 60,
+        "IF_GMG": 33
+      },
+      "ranks": {
+        "AS": 0,
+        "AS_R6": 24,
+        "AS_A9": 36,
+        "AS_N9": 36,
+        "AS_C9": 36,
+        "AS_G9": 36,
+        "SA_R6": 90,
+        "IF_GMG": 378
+      },
+      "candidate_traction_spread": 3.340661081096748e-13,
+      "affine_traction_spread": 1.5974415350789526,
+      "diagnostic_totals": {
+        "AS": 0.11832602799995584,
+        "AS_R6": 0.1529289229999904,
+        "AS_A9": 0.14304632799985484,
+        "AS_N9": 0.15730308699994566,
+        "AS_C9": 0.18583047499998884,
+        "AS_G9": 1.0822627059999377,
+        "SA_R6": 0.05003417099987928,
+        "IF_GMG": 0.07608305899998413
+      }
+    },
+    {
+      "index": 3,
+      "case": [
+        12,
+        16,
+        3,
+        "layers"
+      ],
+      "N": 2448,
+      "primary": true,
+      "first_missing": [
+        "IF_GMG"
+      ],
+      "matched_gate": {
+        "r6": false,
+        "affine": false,
+        "random": true,
+        "geneo": false
+      },
+      "matched_joint": false,
+      "geneo_max_gate": false,
+      "iterations": {
+        "AS": 9,
+        "AS_R6": 18,
+        "AS_A9": 18,
+        "AS_N9": 20,
+        "AS_C9": 18,
+        "AS_G9": 14,
+        "SA_R6": 50,
+        "IF_GMG": 27
+      },
+      "ranks": {
+        "AS": 0,
+        "AS_R6": 24,
+        "AS_A9": 36,
+        "AS_N9": 36,
+        "AS_C9": 36,
+        "AS_G9": 36,
+        "SA_R6": 90,
+        "IF_GMG": 486
+      },
+      "candidate_traction_spread": 4.4408920985003157e-13,
+      "affine_traction_spread": 1.996003996003996,
+      "diagnostic_totals": {
+        "AS": 0.10584709699992345,
+        "AS_R6": 0.14375143999995998,
+        "AS_A9": 0.1645865269999831,
+        "AS_N9": 0.1615981480000528,
+        "AS_C9": 0.15303742699995837,
+        "AS_G9": 1.1477025899998807,
+        "SA_R6": 0.04987668599994777,
+        "IF_GMG": 0.07302459499999259
+      }
+    },
+    {
+      "index": 4,
+      "case": [
+        8,
+        12,
+        3,
+        "uniform"
+      ],
+      "N": 1248,
+      "primary": false,
+      "first_missing": [],
+      "matched_gate": {
+        "r6": false,
+        "affine": false,
+        "random": true,
+        "geneo": false
+      },
+      "matched_joint": false,
+      "geneo_max_gate": true,
+      "iterations": {
+        "AS": 12,
+        "AS_R6": 17,
+        "AS_A9": 18,
+        "AS_N9": 24,
+        "AS_C9": 18,
+        "AS_G9": 16,
+        "SA_R6": 41,
+        "IF_GMG": 37
+      },
+      "ranks": {
+        "AS": 0,
+        "AS_R6": 18,
+        "AS_A9": 27,
+        "AS_N9": 27,
+        "AS_C9": 27,
+        "AS_G9": 27,
+        "SA_R6": 48,
+        "IF_GMG": 144
+      },
+      "candidate_traction_spread": 0.0,
+      "affine_traction_spread": 0.0,
+      "diagnostic_totals": {
+        "AS": 0.06268332099989493,
+        "AS_R6": 0.041810053999938646,
+        "AS_A9": 0.044958663999977944,
+        "AS_N9": 0.0512792269998954,
+        "AS_C9": 0.04483551900000293,
+        "AS_G9": 0.3150814899998977,
+        "SA_R6": 0.0240031559998215,
+        "IF_GMG": 0.02027152000005117
+      }
+    },
+    {
+      "index": 5,
+      "case": [
+        8,
+        12,
+        3,
+        "checker"
+      ],
+      "N": 1248,
+      "primary": false,
+      "first_missing": [],
+      "matched_gate": {
+        "r6": false,
+        "affine": false,
+        "random": false,
+        "geneo": false
+      },
+      "matched_joint": false,
+      "geneo_max_gate": false,
+      "iterations": {
+        "AS": 24,
+        "AS_R6": 29,
+        "AS_A9": 28,
+        "AS_N9": 29,
+        "AS_C9": 28,
+        "AS_G9": 20,
+        "SA_R6": 93,
+        "IF_GMG": 70
+      },
+      "ranks": {
+        "AS": 0,
+        "AS_R6": 18,
+        "AS_A9": 27,
+        "AS_N9": 27,
+        "AS_C9": 27,
+        "AS_G9": 27,
+        "SA_R6": 48,
+        "IF_GMG": 144
+      },
+      "candidate_traction_spread": 1.9960039960039972,
+      "affine_traction_spread": 1.996003996003996,
+      "diagnostic_totals": {
+        "AS": 0.04797468799995386,
+        "AS_R6": 0.056289052000124684,
+        "AS_A9": 0.059448020999980145,
+        "AS_N9": 0.07013579599993136,
+        "AS_C9": 0.07048380099990936,
+        "AS_G9": 0.29335130599997683,
+        "SA_R6": 0.04402161200005139,
+        "IF_GMG": 0.029537854000068364
+      }
+    }
+  ]
+}
