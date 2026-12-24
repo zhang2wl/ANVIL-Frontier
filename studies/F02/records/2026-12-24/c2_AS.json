@@ -1,0 +1,156 @@
+{
+  "case": [
+    12,
+    16,
+    3,
+    "band"
+  ],
+  "index": 2,
+  "arm": "AS",
+  "N": 2448,
+  "trace_columns": [
+    "iter",
+    "recursive",
+    "true"
+  ],
+  "trace": [
+    [
+      1,
+      1.914230505345259,
+      1.9142305053452693
+    ],
+    [
+      2,
+      0.8656933084096452,
+      0.8656933084096425
+    ],
+    [
+      3,
+      0.19556985991936976,
+      0.19556985991936493
+    ],
+    [
+      4,
+      0.03507371306100808,
+      0.03507371306098401
+    ],
+    [
+      5,
+      0.005875121756411763,
+      0.005875121756428108
+    ],
+    [
+      6,
+      0.00041908264322535263,
+      0.000419082643231065
+    ],
+    [
+      7,
+      1.8979466308783344e-05,
+      1.8979466306061068e-05
+    ],
+    [
+      8,
+      4.298371384965031e-07,
+      4.298371021662313e-07
+    ],
+    [
+      9,
+      3.996820210556138e-08,
+      3.9968197584797004e-08
+    ],
+    [
+      10,
+      1.901019132428342e-09,
+      1.9010135160905325e-09
+    ]
+  ],
+  "iterations": 10,
+  "reason": "converged",
+  "gate": {
+    "pass_gate": true,
+    "true_residual": 1.9010135160905325e-09,
+    "qoi": 0.07692778643652154,
+    "qoi_reference": 0.07692778643652262,
+    "qoi_error": 1.4071215345611582e-14,
+    "energy": 2.72404297075305e-14,
+    "force": 1.1517722243129842e-10,
+    "moment": 6.144462075763049e-11
+  },
+  "oracle": {
+    "pass_gate": true,
+    "true_residual": 1.091735312119701e-12,
+    "qoi": 0.07692778643652262,
+    "qoi_reference": 0.07692778643652262,
+    "qoi_error": 0.0,
+    "energy": 3.0668033445563705e-15,
+    "force": 5.592990525707275e-13,
+    "moment": 3.6304113411122974e-13
+  },
+  "perturb": {
+    "pass_gate": false,
+    "true_residual": 0.010000000000035416,
+    "qoi": 0.07769706430088785,
+    "qoi_reference": 0.07692778643652262,
+    "qoi_error": 0.010000000000000061,
+    "energy": 0.010000000000004715,
+    "force": 0.009999999999544713,
+    "moment": 0.009608520014762489
+  },
+  "counts": {
+    "pc": 10,
+    "pc_K": 0,
+    "outer_K": 10,
+    "trace_K": 10,
+    "local_solves": 40,
+    "coarse_solves": 0
+  },
+  "assembly_s": 0.021029493000014554,
+  "setup_s": 0.058831940999994004,
+  "solve_s": 0.035208573999966575,
+  "oracle_s": 0.08002645200008374,
+  "acceptance_s": 0.0032560199999807082,
+  "rss_setup_KiB": 92404,
+  "rss_solve_KiB": 92660,
+  "rss_after_oracle_KiB": 102772,
+  "K_bytes": 1447996,
+  "full_K_bytes": 1583428,
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "metrics": {
+    "traction_spread": 3.340661081096748e-13,
+    "affine_traction_spread": 1.5974415350789526,
+    "pou_error": 0.0
+  },
+  "eigen": [],
+  "local_setup_s": 0.058580493000022216,
+  "basis_setup_s": 0.0,
+  "galerkin_factor_s": 0.0,
+  "local_factor_bytes": 28230912,
+  "coarse_factor_bytes": 0,
+  "transfer_bytes": 0,
+  "coarse_rank": 0,
+  "transfer_nnz": 0,
+  "local_sizes": [
+    864,
+    1008,
+    1008,
+    864
+  ],
+  "stderr": "",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "/tmp/frontier-f02/run.py",
+    "--worker",
+    "2",
+    "AS"
+  ]
+}
