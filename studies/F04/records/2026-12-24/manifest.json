@@ -1,0 +1,102 @@
+{
+  "wall_s": 11.131980934000012,
+  "files": [
+    {
+      "file": "n4_h0_CSR.json",
+      "error": null
+    },
+    {
+      "file": "n4_h0_BSR.json",
+      "error": null
+    },
+    {
+      "file": "n4_h0_FACT_Q.json",
+      "error": null
+    },
+    {
+      "file": "n4_h0_REPEAT_Q.json",
+      "error": null
+    },
+    {
+      "file": "n4_h1_CSR.json",
+      "error": null
+    },
+    {
+      "file": "n4_h1_BSR.json",
+      "error": null
+    },
+    {
+      "file": "n4_h1_FACT_Q.json",
+      "error": null
+    },
+    {
+      "file": "n4_h1_REPEAT_Q.json",
+      "error": null
+    },
+    {
+      "file": "n8_h0_CSR.json",
+      "error": null
+    },
+    {
+      "file": "n8_h0_BSR.json",
+      "error": null
+    },
+    {
+      "file": "n8_h0_FACT_Q.json",
+      "error": null
+    },
+    {
+      "file": "n8_h0_REPEAT_Q.json",
+      "error": null
+    },
+    {
+      "file": "n8_h1_CSR.json",
+      "error": null
+    },
+    {
+      "file": "n8_h1_BSR.json",
+      "error": null
+    },
+    {
+      "file": "n8_h1_FACT_Q.json",
+      "error": null
+    },
+    {
+      "file": "n8_h1_REPEAT_Q.json",
+      "error": null
+    },
+    {
+      "file": "n12_h0_CSR.json",
+      "error": null
+    },
+    {
+      "file": "n12_h0_BSR.json",
+      "error": null
+    },
+    {
+      "file": "n12_h0_FACT_Q.json",
+      "error": null
+    },
+    {
+      "file": "n12_h0_REPEAT_Q.json",
+      "error": null
+    },
+    {
+      "file": "n12_h1_CSR.json",
+      "error": null
+    },
+    {
+      "file": "n12_h1_BSR.json",
+      "error": null
+    },
+    {
+      "file": "n12_h1_FACT_Q.json",
+      "error": null
+    },
+    {
+      "file": "n12_h1_REPEAT_Q.json",
+      "error": null
+    }
+  ],
+  "plan_commit": "5ba916472c91d1ad478c89028faeb741b7a0ee7a"
+}

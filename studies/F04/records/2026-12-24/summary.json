@@ -1,0 +1,172 @@
+{
+  "verdict": "STRUCTURAL_GATE_MET",
+  "numeric_accepted_arms": 24,
+  "primary_ledger_hits": 4,
+  "cases": [
+    {
+      "n": 4,
+      "h": 0,
+      "primary": false,
+      "N": 192,
+      "m": 6,
+      "baseline_bytes": 10020,
+      "candidate_bytes": 14112,
+      "ratio": 1.408383233532934,
+      "including_common_ratio": 1.0406081295649412,
+      "iterations": {
+        "CSR": 25,
+        "BSR": 25,
+        "FACT_Q": 25,
+        "REPEAT_Q": 25
+      },
+      "iteration_gate": true,
+      "ledger_gate": false,
+      "diagnostic_total_s": {
+        "CSR": 0.008579227999916839,
+        "BSR": 0.005595537999965927,
+        "FACT_Q": 0.006505847999960679,
+        "REPEAT_Q": 0.004969146999997065
+      },
+      "diagnostic_ratio_to_fastest_explicit": 0.8880552683276074
+    },
+    {
+      "n": 4,
+      "h": 1,
+      "primary": false,
+      "N": 192,
+      "m": 6,
+      "baseline_bytes": 10020,
+      "candidate_bytes": 14112,
+      "ratio": 1.408383233532934,
+      "including_common_ratio": 1.0394250038538615,
+      "iterations": {
+        "CSR": 30,
+        "BSR": 30,
+        "FACT_Q": 30,
+        "REPEAT_Q": 30
+      },
+      "iteration_gate": true,
+      "ledger_gate": false,
+      "diagnostic_total_s": {
+        "CSR": 0.005915350000009312,
+        "BSR": 0.006054778000020633,
+        "FACT_Q": 0.005971444000124393,
+        "REPEAT_Q": 0.0057870269999966695
+      },
+      "diagnostic_ratio_to_fastest_explicit": 0.9783067781259874
+    },
+    {
+      "n": 8,
+      "h": 0,
+      "primary": true,
+      "N": 1536,
+      "m": 48,
+      "baseline_bytes": 168484,
+      "candidate_bytes": 64512,
+      "ratio": 0.3828968922865079,
+      "including_common_ratio": 0.9038755963167042,
+      "iterations": {
+        "CSR": 35,
+        "BSR": 35,
+        "FACT_Q": 35,
+        "REPEAT_Q": 35
+      },
+      "iteration_gate": true,
+      "ledger_gate": true,
+      "diagnostic_total_s": {
+        "CSR": 0.031247681999957422,
+        "BSR": 0.033081759999959104,
+        "FACT_Q": 0.03546325499996783,
+        "REPEAT_Q": 0.03525175700008276
+      },
+      "diagnostic_ratio_to_fastest_explicit": 1.128139904909772
+    },
+    {
+      "n": 8,
+      "h": 1,
+      "primary": true,
+      "N": 1536,
+      "m": 48,
+      "baseline_bytes": 168484,
+      "candidate_bytes": 64512,
+      "ratio": 0.3828968922865079,
+      "including_common_ratio": 0.9054614360638089,
+      "iterations": {
+        "CSR": 58,
+        "BSR": 58,
+        "FACT_Q": 58,
+        "REPEAT_Q": 58
+      },
+      "iteration_gate": true,
+      "ledger_gate": true,
+      "diagnostic_total_s": {
+        "CSR": 0.03661925299991253,
+        "BSR": 0.037564490000136175,
+        "FACT_Q": 0.04265217699992263,
+        "REPEAT_Q": 0.04848009300008016
+      },
+      "diagnostic_ratio_to_fastest_explicit": 1.3238962848367213
+    },
+    {
+      "n": 12,
+      "h": 0,
+      "primary": true,
+      "N": 5184,
+      "m": 162,
+      "baseline_bytes": 823076,
+      "candidate_bytes": 343584,
+      "ratio": 0.4174389728287546,
+      "including_common_ratio": 0.8840408531253144,
+      "iterations": {
+        "CSR": 36,
+        "BSR": 36,
+        "FACT_Q": 36,
+        "REPEAT_Q": 36
+      },
+      "iteration_gate": true,
+      "ledger_gate": true,
+      "diagnostic_total_s": {
+        "CSR": 0.14318863300013618,
+        "BSR": 0.10309139700007108,
+        "FACT_Q": 0.18622989299990422,
+        "REPEAT_Q": 0.18646693799996683
+      },
+      "diagnostic_ratio_to_fastest_explicit": 1.8087536247068052
+    },
+    {
+      "n": 12,
+      "h": 1,
+      "primary": true,
+      "N": 5184,
+      "m": 162,
+      "baseline_bytes": 823076,
+      "candidate_bytes": 343584,
+      "ratio": 0.4174389728287546,
+      "including_common_ratio": 0.8850430202807155,
+      "iterations": {
+        "CSR": 61,
+        "BSR": 61,
+        "FACT_Q": 61,
+        "REPEAT_Q": 61
+      },
+      "iteration_gate": true,
+      "ledger_gate": true,
+      "diagnostic_total_s": {
+        "CSR": 0.12333547400010048,
+        "BSR": 0.13593219200004114,
+        "FACT_Q": 0.1960789869999644,
+        "REPEAT_Q": 0.22038901999985683
+      },
+      "diagnostic_ratio_to_fastest_explicit": 1.7869069850874963
+    }
+  ],
+  "max_gate_metrics": {
+    "true_residual": 9.203946028037357e-09,
+    "qoi_error": 1.1571137561747969e-12,
+    "energy": 1.1580011133484376e-12,
+    "force": 1.2249095188124917e-11,
+    "moment": 6.412639579081929e-12
+  },
+  "max_parity": 3.213267097906206e-12,
+  "wall_s": 11.131980934000012
+}
