@@ -1,0 +1,67 @@
+{
+  "study": "F08.003",
+  "preregistered_commit": "c2195c4f2d6818529f1dea725fdb3fb8eb16516a",
+  "actual_command": "cd /tmp/frontier_f08003 && timeout 310s python -B run.py record_20261224",
+  "files": [
+    {
+      "path": "studies/F08_003/run.py",
+      "sha256": "58a56ea25d29fe2d45f116bd97bc1335ab419d7caa554d878271d27f43fd506a",
+      "bytes": 31759
+    },
+    {
+      "path": "studies/F08_003/records/2026-12-24/case_00.json",
+      "sha256": "b24b4d1abea353b24ef893e912d18eb68654f80f7c3ae8d2d16f9adf688d2129",
+      "bytes": 76883
+    },
+    {
+      "path": "studies/F08_003/records/2026-12-24/case_01.json",
+      "sha256": "e64aa4aed03201a428e4dcef710fe318305ab8eb8493e4abe25b0dc3c31e208a",
+      "bytes": 78430
+    },
+    {
+      "path": "studies/F08_003/records/2026-12-24/case_02.json",
+      "sha256": "f94e88d326c58f3e96e71e107d594a89819df48da0b1a09f6c48dbefb3fda8cf",
+      "bytes": 99954
+    },
+    {
+      "path": "studies/F08_003/records/2026-12-24/case_03.json",
+      "sha256": "1ea6feb7b49fa2e36844e2e179a7cc80c6c71cded0916a50a622a1e306aaf0ee",
+      "bytes": 102983
+    },
+    {
+      "path": "studies/F08_003/records/2026-12-24/case_04.json",
+      "sha256": "4d8e687ddaae5cb7ae73341c8214e3db1350a33b2d2d2a9a682e251df630a8fe",
+      "bytes": 130113
+    },
+    {
+      "path": "studies/F08_003/records/2026-12-24/case_05.json",
+      "sha256": "bd51302e8055cb1d958ab9d9e72747dc8abdeac162a8a8337adea764f59cda9e",
+      "bytes": 134864
+    },
+    {
+      "path": "studies/F08_003/records/2026-12-24/case_06.json",
+      "sha256": "96166442d61e0974c2957d4e727d0201940d6505438cd55fb8483decffeef6be",
+      "bytes": 19242
+    },
+    {
+      "path": "studies/F08_003/records/2026-12-24/case_07.json",
+      "sha256": "851f9b3ecb8c7c920f21c6fc6cc40cf8c6679a2b9a3c93109a74d549b96b2228",
+      "bytes": 78839
+    },
+    {
+      "path": "studies/F08_003/records/2026-12-24/case_08.json",
+      "sha256": "1c33ee68dc5ed36b0ce3e77d0dd4ec8d9bffe1b74d3a85990efb75b3c3a0f003",
+      "bytes": 152790
+    },
+    {
+      "path": "studies/F08_003/records/2026-12-24/case_09.json",
+      "sha256": "0dd5d2f4ff2c1e085c1bc4dfcbbad3616616f8af6b25f10ad9c35eb2f9725bcc",
+      "bytes": 21764
+    },
+    {
+      "path": "studies/F08_003/records/2026-12-24/summary.json",
+      "sha256": "f0a855f6b79db737842eb767f7c5b3c663656af4e3f8a04776741a5850e07b14",
+      "bytes": 4590
+    }
+  ]
+}
